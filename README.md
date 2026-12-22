@@ -67,6 +67,23 @@ Run in a configured FEniCSx environment using a single process:
 python fenicsx_3d_linear_elasticity_cantilever.py
 ```
 
+## Simulation Results
+
+### Deformed Configuration
+![Deflection](deflection.png)
+
+### Von Mises Stress
+![Stress](stress.png)
+
+### Numerical and Analytical Comparison
+![Comparison](comparison_error.png)
+
+### Displacement Error
+![Absolute Error](disp_vs_abs_error.png)
+
+### Centerline Deflection
+![Deflection Comparison](scale_plot.png)
+
 ## References
 
 Dokken, J. S.
